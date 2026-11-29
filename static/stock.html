@@ -129,6 +129,19 @@ main { padding: 20px 24px 60px; max-width: 1200px; margin: 0 auto; }
 .group-head.collapsed .arrow { transform: rotate(-90deg); }
 .group-head .cnt { font-weight: 400; font-size: 12px; color: var(--text-dim); }
 .empty { text-align: center; color: var(--text-dim); padding: 80px 0; }
+/* 首次加载等待特效：旋转圆环 + 呼吸省略号，随深浅色主题自动变色 */
+.loading-box { padding: 90px 0; }
+.loading-box .spin {
+  width: 34px; height: 34px; margin: 0 auto 14px;
+  border: 3px solid var(--border); border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spin .8s linear infinite;
+}
+.loading-box .loading-text { font-size: 13px; letter-spacing: 1px; }
+.loading-box .dots i { font-style: normal; animation: pulse 1.2s infinite; }
+.loading-box .dots i:nth-child(2) { animation-delay: .2s; }
+.loading-box .dots i:nth-child(3) { animation-delay: .4s; }
+@keyframes spin { to { transform: rotate(360deg); } }
 /* 数据接口被停用时的占位卡片：居中卡片 + 图标，风格与看板一致 */
 .disabled-wrap { display: flex; justify-content: center; padding: 56px 12px; }
 .disabled-card {
@@ -469,6 +482,10 @@ body:has(dialog[open]) { overflow: hidden; }
 <div class="sort-menu" id="sort-menu" role="listbox" hidden></div>
 
 <main>
+  <div class="empty loading-box" id="loading">
+    <div class="spin"></div>
+    <div class="loading-text">正在加载数据<span class="dots"><i>.</i><i>.</i><i>.</i></span></div>
+  </div>
   <div id="list"></div>
   <div class="empty" id="empty" hidden>
     暂没有启用中的采集任务，或数据还在等待第一轮采集。
@@ -855,6 +872,7 @@ async function load() {
       if (data.site.footer) { f.textContent = data.site.footer; f.hidden = false; }
     }
     $("disabled-box").hidden = true;
+    $("loading").hidden = true;
     render();
     $("updated").innerHTML = `<span class="live"></span>数据更新于 ${new Date().toLocaleTimeString("zh-CN", { hour12: false })}`;
     $("err").hidden = true;
@@ -864,6 +882,7 @@ async function load() {
       showDisabledCard();
     } else {
       $("disabled-box").hidden = true;
+      $("loading").hidden = true;
       $("err").textContent = "加载失败：" + e.message + "（稍后自动重试）";
       $("err").hidden = false;
     }
@@ -872,6 +891,7 @@ async function load() {
 
 function showDisabledCard() {
   $("err").hidden = true;
+  $("loading").hidden = true;
   $("empty").hidden = true;
   $("filterbar").hidden = true;
   $("list").innerHTML = "";
