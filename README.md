@@ -11,6 +11,9 @@
 页面：
   http://127.0.0.1:8787/         公开只读看板：各服务器存量情况（无需登录）
   http://127.0.0.1:8787/mianban  管理后台（需管理员登录）
+
+在线静态版（GitHub Pages，Actions 每 5 分钟采集，无需自备设备）：
+  https://modefa888.github.io/web_monitor/
 ```
 
 ## 账号与权限

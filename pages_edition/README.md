@@ -30,7 +30,7 @@ docs/
 3. 开启 **Pages**：Settings → Pages → Build and deployment →
    Source 选 **Deploy from a branch**，Branch 选 **main**、文件夹选 **/docs** → Save；
 4. 等 Actions 跑完第一轮（或手动 Run workflow），
-   访问 `https://<用户名>.github.io/web_monitor/` 即可看到看板。
+   访问 https://modefa888.github.io/web_monitor/ 即可看到看板。
 
 > 注意：仓库必须 **Public** 才有免费 Actions / Pages；
 > 私有仓库需要 GitHub Pro 且 Pages 属于付费功能。
