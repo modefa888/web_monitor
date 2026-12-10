@@ -3,8 +3,8 @@
   "fails": 0,
   "history": [
    1,
-   1,
    0,
+   1,
    1,
    1,
    1,
@@ -53,28 +53,8 @@
    1,
    1
   ],
-  "last_ts": 1796840324.1497593,
+  "last_ts": 1796888600.2940443,
   "trend": [
-   {
-    "started_at": 1796759637.4816842,
-    "ok": true,
-    "message": "轻量应用服务器 2核2G4M：有货！剩余 93413 台（总量 100000，已抢 7%）",
-    "data": {
-     "remaining": 93413,
-     "in_stock": true,
-     "percent": 7
-    }
-   },
-   {
-    "started_at": 1796790567.3699384,
-    "ok": true,
-    "message": "轻量应用服务器 2核2G4M：有货！剩余 93374 台（总量 100000，已抢 7%）",
-    "data": {
-     "remaining": 93374,
-     "in_stock": true,
-     "percent": 7
-    }
-   },
    {
     "started_at": 1796840324.1497593,
     "ok": true,
@@ -84,11 +64,21 @@
      "in_stock": true,
      "percent": 7
     }
+   },
+   {
+    "started_at": 1796888600.2940443,
+    "ok": true,
+    "message": "轻量应用服务器 2核2G4M：有货！剩余 93228 台（总量 100000，已抢 7%）",
+    "data": {
+     "remaining": 93228,
+     "in_stock": true,
+     "percent": 7
+    }
    }
   ]
  },
  "阿里云 轻量应用服务器 2核2G 38元/年 秒杀": {
-  "fails": 51,
+  "fails": 52,
   "history": [
    0,
    0,
@@ -141,22 +131,16 @@
    0,
    0
   ],
-  "last_ts": 1796840324.1497593,
+  "last_ts": 1796888600.2940443,
   "trend": [
    {
-    "started_at": 1796759637.4816842,
-    "ok": false,
-    "message": "轻量应用服务器 2核2G（38元/1年起）：接口没有返回场次数据（活动可能已结束）",
-    "data": {}
-   },
-   {
-    "started_at": 1796790567.3699384,
-    "ok": false,
-    "message": "轻量应用服务器 2核2G（38元/1年起）：接口没有返回场次数据（活动可能已结束）",
-    "data": {}
-   },
-   {
     "started_at": 1796840324.1497593,
+    "ok": false,
+    "message": "轻量应用服务器 2核2G（38元/1年起）：接口没有返回场次数据（活动可能已结束）",
+    "data": {}
+   },
+   {
+    "started_at": 1796888600.2940443,
     "ok": false,
     "message": "轻量应用服务器 2核2G（38元/1年起）：接口没有返回场次数据（活动可能已结束）",
     "data": {}
@@ -213,30 +197,11 @@
    1,
    1,
    1,
+   1,
    1
   ],
-  "last_ts": 1796840324.1497593,
+  "last_ts": 1796888600.2940443,
   "trend": [
-   {
-    "started_at": 1796759637.4816842,
-    "ok": true,
-    "message": "Flexus L实例-2核2G2M 1年（36元/年）：有货！剩余 138 台，今日 2/140，进度 1%",
-    "data": {
-     "remaining": 138,
-     "in_stock": true,
-     "percent": 1
-    }
-   },
-   {
-    "started_at": 1796790567.3699384,
-    "ok": true,
-    "message": "Flexus L实例-2核2G2M 1年（36元/年）：有货！剩余 113 台，今日 27/140，进度 19%",
-    "data": {
-     "remaining": 113,
-     "in_stock": true,
-     "percent": 19
-    }
-   },
    {
     "started_at": 1796840324.1497593,
     "ok": true,
@@ -245,6 +210,16 @@
      "remaining": 136,
      "in_stock": true,
      "percent": 2
+    }
+   },
+   {
+    "started_at": 1796888600.2940443,
+    "ok": true,
+    "message": "Flexus L实例-2核2G2M 1年（36元/年）：有货！剩余 84 台，今日 56/140，进度 40%",
+    "data": {
+     "remaining": 84,
+     "in_stock": true,
+     "percent": 40
     }
    }
   ]
@@ -299,32 +274,23 @@
    1,
    1,
    1,
+   1,
    1
   ],
-  "last_ts": 1796840324.1497593,
+  "last_ts": 1796888600.2940443,
   "trend": [
    {
-    "started_at": 1796759637.4816842,
-    "ok": true,
-    "message": "轻量应用服务器 2核2G 200M峰值带宽 68元/年 新人专享：可下单！折后 68 元/年（原价 459 元），优惠「阿里云平台新用户享折上折，68元1年」",
-    "data": {
-     "remaining": 100,
-     "in_stock": true,
-     "progress": 0.0
-    }
-   },
-   {
-    "started_at": 1796790567.3699384,
-    "ok": true,
-    "message": "轻量应用服务器 2核2G 200M峰值带宽 68元/年 新人专享：可下单！折后 68 元/年（原价 459 元），优惠「阿里云平台新用户享折上折，68元1年」",
-    "data": {
-     "remaining": 100,
-     "in_stock": true,
-     "progress": 0.0
-    }
-   },
-   {
     "started_at": 1796840324.1497593,
+    "ok": true,
+    "message": "轻量应用服务器 2核2G 200M峰值带宽 68元/年 新人专享：可下单！折后 68 元/年（原价 459 元），优惠「阿里云平台新用户享折上折，68元1年」",
+    "data": {
+     "remaining": 100,
+     "in_stock": true,
+     "progress": 0.0
+    }
+   },
+   {
+    "started_at": 1796888600.2940443,
     "ok": true,
     "message": "轻量应用服务器 2核2G 200M峰值带宽 68元/年 新人专享：可下单！折后 68 元/年（原价 459 元），优惠「阿里云平台新用户享折上折，68元1年」",
     "data": {
@@ -385,34 +351,26 @@
    1,
    1,
    1,
+   1,
    1
   ],
-  "last_ts": 1796840324.1497593,
+  "last_ts": 1796888600.2940443,
   "trend": [
-   {
-    "started_at": 1796759637.4816842,
-    "ok": true,
-    "message": "2C2G-40G SSD系统盘-3M带宽-200G月流量：有货！剩余 10 台（本场 10，已抢 0）",
-    "data": {
-     "remaining": 10,
-     "in_stock": true
-    }
-   },
-   {
-    "started_at": 1796790567.3699384,
-    "ok": true,
-    "message": "2C2G-40G SSD系统盘-3M带宽-200G月流量：有货！剩余 6 台（本场 10，已抢 4）",
-    "data": {
-     "remaining": 6,
-     "in_stock": true
-    }
-   },
    {
     "started_at": 1796840324.1497593,
     "ok": true,
     "message": "2C2G-40G SSD系统盘-3M带宽-200G月流量：有货！剩余 10 台（本场 10，已抢 0）",
     "data": {
      "remaining": 10,
+     "in_stock": true
+    }
+   },
+   {
+    "started_at": 1796888600.2940443,
+    "ok": true,
+    "message": "2C2G-40G SSD系统盘-3M带宽-200G月流量：有货！剩余 7 台（本场 10，已抢 3）",
+    "data": {
+     "remaining": 7,
      "in_stock": true
     }
    }
@@ -468,21 +426,13 @@
    1,
    1,
    1,
+   1,
    1
   ],
-  "last_ts": 1796840324.1497593,
+  "last_ts": 1796888600.2940443,
   "trend": [
    {
-    "started_at": 1796759637.4816842,
-    "ok": true,
-    "message": "2C4G-60G SSD系统盘-5M带宽-500G月流量：有货！剩余 15 台（本场 15，已抢 0）",
-    "data": {
-     "remaining": 15,
-     "in_stock": true
-    }
-   },
-   {
-    "started_at": 1796790567.3699384,
+    "started_at": 1796840324.1497593,
     "ok": true,
     "message": "2C4G-60G SSD系统盘-5M带宽-500G月流量：有货！剩余 12 台（本场 12，已抢 0）",
     "data": {
@@ -491,7 +441,7 @@
     }
    },
    {
-    "started_at": 1796840324.1497593,
+    "started_at": 1796888600.2940443,
     "ok": true,
     "message": "2C4G-60G SSD系统盘-5M带宽-500G月流量：有货！剩余 12 台（本场 12，已抢 0）",
     "data": {
@@ -551,36 +501,27 @@
    1,
    1,
    1,
+   1,
    1
   ],
-  "last_ts": 1796840324.1497593,
+  "last_ts": 1796888600.2940443,
   "trend": [
-   {
-    "started_at": 1796759637.4816842,
-    "ok": true,
-    "message": "轻量应用服务器 4核4G3M：有货！剩余 89088 台（总量 100000，已抢 11%）",
-    "data": {
-     "remaining": 89088,
-     "in_stock": true,
-     "percent": 11
-    }
-   },
-   {
-    "started_at": 1796790567.3699384,
-    "ok": true,
-    "message": "轻量应用服务器 4核4G3M：有货！剩余 89030 台（总量 100000，已抢 11%）",
-    "data": {
-     "remaining": 89030,
-     "in_stock": true,
-     "percent": 11
-    }
-   },
    {
     "started_at": 1796840324.1497593,
     "ok": true,
     "message": "轻量应用服务器 4核4G3M：有货！剩余 88845 台（总量 100000，已抢 11%）",
     "data": {
      "remaining": 88845,
+     "in_stock": true,
+     "percent": 11
+    }
+   },
+   {
+    "started_at": 1796888600.2940443,
+    "ok": true,
+    "message": "轻量应用服务器 4核4G3M：有货！剩余 88699 台（总量 100000，已抢 11%）",
+    "data": {
+     "remaining": 88699,
      "in_stock": true,
      "percent": 11
     }
@@ -637,36 +578,27 @@
    1,
    1,
    1,
+   1,
    1
   ],
-  "last_ts": 1796840324.1497593,
+  "last_ts": 1796888600.2940443,
   "trend": [
-   {
-    "started_at": 1796759637.4816842,
-    "ok": true,
-    "message": "轻量应用服务器 2核4G5M：有货！剩余 97764 台（总量 100000，已抢 2%）",
-    "data": {
-     "remaining": 97764,
-     "in_stock": true,
-     "percent": 2
-    }
-   },
-   {
-    "started_at": 1796790567.3699384,
-    "ok": true,
-    "message": "轻量应用服务器 2核4G5M：有货！剩余 97755 台（总量 100000，已抢 2%）",
-    "data": {
-     "remaining": 97755,
-     "in_stock": true,
-     "percent": 2
-    }
-   },
    {
     "started_at": 1796840324.1497593,
     "ok": true,
     "message": "轻量应用服务器 2核4G5M：有货！剩余 97726 台（总量 100000，已抢 2%）",
     "data": {
      "remaining": 97726,
+     "in_stock": true,
+     "percent": 2
+    }
+   },
+   {
+    "started_at": 1796888600.2940443,
+    "ok": true,
+    "message": "轻量应用服务器 2核4G5M：有货！剩余 97705 台（总量 100000，已抢 2%）",
+    "data": {
+     "remaining": 97705,
      "in_stock": true,
      "percent": 2
     }
